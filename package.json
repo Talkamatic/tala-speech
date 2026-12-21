@@ -26,6 +26,6 @@
   },
   "type": "module",
   "dependencies": {
-    "speechstate": "^2.18.0"
+    "speechstate": "^2.18.1-pr35-1-50908505287.0"
   }
 }
